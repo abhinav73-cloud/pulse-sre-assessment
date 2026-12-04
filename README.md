@@ -99,3 +99,11 @@ the difference between an unhealthy container and a process that exits.
 I would add container-level integration tests and monitoring with actionable
 alerts, so service failures and recovery behavior can be detected and verified
 automatically.
+
+## Own-work declaration
+
+I confirm that this submission represents my own work. I used OpenAI
+Codex as a coding assistant during planning and implementation. I reviewed
+the generated code and documentation, ran the tests, built and verified
+the container, and take responsibility for understanding and explaining
+the submitted implementation.
